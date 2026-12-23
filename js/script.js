@@ -9,9 +9,9 @@ let cartBtn = document.querySelector('#cart-btn');
 
 if (menuBtn) {
     menuBtn.onclick = () => {
-        navbar.classList.toggle('active');
-        searchForm.classList.remove('active');
-        cartItem.classList.remove('active');
+        if (navbar) navbar.classList.toggle('active');
+        if (searchForm) searchForm.classList.remove('active');
+        if (cartItem) cartItem.classList.remove('active');
     };
 }
 
